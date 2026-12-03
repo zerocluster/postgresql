@@ -1,5 +1,21 @@
 # Changelog
 
+### v2.34.4 (2026-12-03)
+
+**Code refactoring**:
+
+- \[PATCH] refactor: refactor tar api (● [0c02620](https://github.com/zerocluster/postgresql/commit/0c02620); 👬 zdm)
+
+- \[PATCH] refactor: update tar helper usage (● [950f3ff](https://github.com/zerocluster/postgresql/commit/950f3ff); 👬 zdm)
+
+**Other changes**:
+
+- chore: lint (● [f3be7bc](https://github.com/zerocluster/postgresql/commit/f3be7bc); 👬 zdm)
+
+- chore(deps): update locked dependencies (● [7ab5a1e](https://github.com/zerocluster/postgresql/commit/7ab5a1e), [d5f5d49](https://github.com/zerocluster/postgresql/commit/d5f5d49); 👬 zdm)
+
+Compare with the previous release: [v2.34.3...v2.34.4](https://github.com/zerocluster/postgresql/compare/v2.34.3...v2.34.4)
+
 ### v2.34.3 (2026-11-29)
 
 **Other changes**:
