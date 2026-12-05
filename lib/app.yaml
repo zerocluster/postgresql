@@ -11,4 +11,4 @@ defaultService: main
 
 components:
   env:
-    name: postgresql
+    appName: postgresql
