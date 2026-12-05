@@ -1,5 +1,25 @@
 # Changelog
 
+### v2.35.0 (2026-12-05)
+
+**New features**:
+
+- \[MINOR] feat: rename env.name to env.appName (● [4da9c68](https://github.com/zerocluster/postgresql/commit/4da9c68); 👬 zdm)
+
+- \[MINOR] feat: rename env.root to env.rootDir (● [f33180a](https://github.com/zerocluster/postgresql/commit/f33180a); 👬 zdm)
+
+**Code refactoring**:
+
+- \[PATCH] refactor: remove configurable postgres data directory (● [1c877ce](https://github.com/zerocluster/postgresql/commit/1c877ce); 👬 zdm)
+
+- \[PATCH] refactor: rename lifecycle hook to afterStart (● [eef198e](https://github.com/zerocluster/postgresql/commit/eef198e); 👬 zdm)
+
+**Other changes**:
+
+- chore(deps): update locked dependencies (● [6098a9d](https://github.com/zerocluster/postgresql/commit/6098a9d), [0a283fc](https://github.com/zerocluster/postgresql/commit/0a283fc); 👬 zdm)
+
+Compare with the previous release: [v2.34.6...v2.35.0](https://github.com/zerocluster/postgresql/compare/v2.34.6...v2.35.0)
+
 ### v2.34.6 (2026-12-04)
 
 **Other changes**:
