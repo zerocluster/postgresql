@@ -7,7 +7,6 @@
   properties:
     clusterName: { type: string }
     clusterVersion: { type: integer, minimum: 18 }
-    dataDir: { type: ["null", string] }
 
     access:
       type: array
@@ -56,7 +55,7 @@
         type: string
 
   additionalProperties: false
-  required: [clusterName, clusterVersion, dataDir, access, backup, primary, standby-synchronous, standby-asynchronous, packages]
+  required: [clusterName, clusterVersion, access, backup, primary, standby-synchronous, standby-asynchronous, packages]
 
 - $id: role-config
   type: object

@@ -8,7 +8,6 @@ optionalDependencies:
 config:
   clusterName: main
   clusterVersion: ~
-  dataDir: ~
 
   access:
     - { host: local, database: all, user: all, address: ~, auth-method: trust, auth-options: ~ }
