@@ -1,5 +1,13 @@
 # Changelog
 
+### v2.35.2 (2026-12-09)
+
+**Other changes**:
+
+- chore(deps): update locked dependencies (● [fb84afd](https://github.com/zerocluster/postgresql/commit/fb84afd); 👬 zdm)
+
+Compare with the previous release: [v2.35.1...v2.35.2](https://github.com/zerocluster/postgresql/compare/v2.35.1...v2.35.2)
+
 ### v2.35.1 (2026-12-08)
 
 **Other changes**:
