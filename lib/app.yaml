@@ -1,13 +1,13 @@
 dependencies:
   - "@corejslib/app"
 
-services:
-  main:
+environments:
+  default:
     components:
       postgresql: true
       rpc: true
 
-defaultService: main
+defaultEnvironmentName: default
 
 components:
   env:
