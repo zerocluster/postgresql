@@ -1,5 +1,17 @@
 # Changelog
 
+### v2.35.7 (2026-12-12)
+
+**Code refactoring**:
+
+- \[PATCH] refactor: rename app services to environments (● [4f7a145](https://github.com/zerocluster/postgresql/commit/4f7a145); 👬 zdm)
+
+**Other changes**:
+
+- chore(deps): update locked dependencies (● [19f8228](https://github.com/zerocluster/postgresql/commit/19f8228); 👬 zdm)
+
+Compare with the previous release: [v2.35.6...v2.35.7](https://github.com/zerocluster/postgresql/compare/v2.35.6...v2.35.7)
+
 ### v2.35.6 (2026-12-11)
 
 **Other changes**:

@@ -1,6 +1,6 @@
 {
     "name": "@zerocluster/postgresql",
-    "version": "2.35.6",
+    "version": "2.35.7",
     "private": true,
     "description": "PostgreSQL service",
     "keywords": [
