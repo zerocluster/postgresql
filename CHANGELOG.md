@@ -1,5 +1,13 @@
 # Changelog
 
+### v2.35.12 (2026-12-13)
+
+**Other changes**:
+
+- chore(deps): update locked dependencies (● [f043cd3](https://github.com/zerocluster/postgresql/commit/f043cd3); 👬 zdm)
+
+Compare with the previous release: [v2.35.11...v2.35.12](https://github.com/zerocluster/postgresql/compare/v2.35.11...v2.35.12)
+
 ### v2.35.11 (2026-12-13)
 
 **Code refactoring**:
