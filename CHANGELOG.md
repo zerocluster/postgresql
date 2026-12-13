@@ -1,5 +1,13 @@
 # Changelog
 
+### v2.35.11 (2026-12-13)
+
+**Code refactoring**:
+
+- \[PATCH] refactor: clarify cluster update logging (● [5ad96e0](https://github.com/zerocluster/postgresql/commit/5ad96e0); 👬 zdm)
+
+Compare with the previous release: [v2.35.10...v2.35.11](https://github.com/zerocluster/postgresql/compare/v2.35.10...v2.35.11)
+
 ### v2.35.10 (2026-12-13)
 
 **Code refactoring**:
