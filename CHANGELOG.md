@@ -1,5 +1,17 @@
 # Changelog
 
+### v2.35.10 (2026-12-13)
+
+**Code refactoring**:
+
+- \[PATCH] refactor: add app required components (● [3d7acf6](https://github.com/zerocluster/postgresql/commit/3d7acf6); 👬 zdm)
+
+**Other changes**:
+
+- chore(deps): update locked dependencies (● [08b34a5](https://github.com/zerocluster/postgresql/commit/08b34a5); 👬 zdm)
+
+Compare with the previous release: [v2.35.9...v2.35.10](https://github.com/zerocluster/postgresql/compare/v2.35.9...v2.35.10)
+
 ### v2.35.9 (2026-12-13)
 
 **Other changes**:
