@@ -2,8 +2,7 @@ dependencies:
   - cluster
   - rpc
 
-optionalDependencies:
-  - nginxUpstream
+optionalDependencies: ~
 
 config:
   clusterName: main
