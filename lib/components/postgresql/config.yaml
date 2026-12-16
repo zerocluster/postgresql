@@ -44,7 +44,7 @@ config:
 
   primary:
     publishUnixSocket: true
-    nginx:
+    proxy:
       enabled: false
       port: 5432
       serverNames: ~
@@ -52,7 +52,7 @@ config:
 
   standby-synchronous:
     publishUnixSocket: true
-    nginx:
+    proxy:
       enabled: false
       port: 5432
       serverNames: ~
@@ -60,7 +60,7 @@ config:
 
   standby-asynchronous:
     publishUnixSocket: true
-    nginx:
+    proxy:
       enabled: false
       port: 5432
       serverNames: ~

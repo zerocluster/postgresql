@@ -61,7 +61,7 @@
   type: object
   properties:
     publishUnixSocket: { type: boolean }
-    nginx:
+    proxy:
       type: object
       properties:
         enabled: { type: boolean }
@@ -75,4 +75,4 @@
       additionalProperties: false
       required: [enabled, port, serverNames, defaultServer]
   additionalProperties: false
-  required: [publishUnixSocket, nginx]
+  required: [publishUnixSocket, proxy]
