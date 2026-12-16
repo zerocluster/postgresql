@@ -1,5 +1,21 @@
 # Changelog
 
+### v2.36.0 (2026-12-16)
+
+**New features**:
+
+- \[MINOR] feat: migrate nginx configuration to service discovery metadata (● [c8f7e04](https://github.com/zerocluster/postgresql/commit/c8f7e04); 👬 zdm)
+
+**Code refactoring**:
+
+- \[PATCH] refactor: rename nginx proxy configuration to proxy (● [d878ab4](https://github.com/zerocluster/postgresql/commit/d878ab4); 👬 zdm)
+
+**Other changes**:
+
+- chore(deps): update locked dependencies (● [20cdc8c](https://github.com/zerocluster/postgresql/commit/20cdc8c); 👬 zdm)
+
+Compare with the previous release: [v2.35.14...v2.36.0](https://github.com/zerocluster/postgresql/compare/v2.35.14...v2.36.0)
+
 ### v2.35.14 (2026-12-14)
 
 **Other changes**:
