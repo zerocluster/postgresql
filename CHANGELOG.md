@@ -1,5 +1,21 @@
 # Changelog
 
+### v2.36.1 (2026-12-17)
+
+**Bug fixes**:
+
+- \[PATCH] fix: fix proxy config (● [563f4af](https://github.com/zerocluster/postgresql/commit/563f4af); 👬 zdm)
+
+**Code refactoring**:
+
+- \[PATCH] refactor: proxy upstreamPort removed (● [7676b22](https://github.com/zerocluster/postgresql/commit/7676b22); 👬 zdm)
+
+**Other changes**:
+
+- chore(deps): update locked dependencies (● [6fbe186](https://github.com/zerocluster/postgresql/commit/6fbe186); 👬 zdm)
+
+Compare with the previous release: [v2.36.0...v2.36.1](https://github.com/zerocluster/postgresql/compare/v2.36.0...v2.36.1)
+
 ### v2.36.0 (2026-12-16)
 
 **New features**:
