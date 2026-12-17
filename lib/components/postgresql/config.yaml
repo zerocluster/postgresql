@@ -51,7 +51,7 @@ config:
       defaultServer: false # true - to accept non-ssl connections
 
   standby-synchronous:
-    publishUnixSocket: true
+    publishUnixSocket: false
     proxy:
       enabled: false
       port: 5432
@@ -59,7 +59,7 @@ config:
       defaultServer: false # true - to accept non-ssl connections
 
   standby-asynchronous:
-    publishUnixSocket: true
+    publishUnixSocket: false
     proxy:
       enabled: false
       port: 5432
