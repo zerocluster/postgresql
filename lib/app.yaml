@@ -1,7 +1,7 @@
 dependencies:
   - "@corejslib/app"
 
-environments:
+configurations:
   default:
     requiredComponents:
       postgresql: true
@@ -9,7 +9,7 @@ environments:
 
     components: ~
 
-defaultEnvironmentName: default
+defaultConfigurationName: default
 
 components:
   env:
