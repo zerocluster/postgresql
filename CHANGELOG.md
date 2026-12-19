@@ -1,5 +1,17 @@
 # Changelog
 
+### v2.36.3 (2026-12-19)
+
+**Bug fixes**:
+
+- \[PATCH] fix: rename environments to configurations (● [9c9b59a](https://github.com/zerocluster/postgresql/commit/9c9b59a); 👬 zdm)
+
+**Other changes**:
+
+- chore(deps): update locked dependencies (● [8a690b2](https://github.com/zerocluster/postgresql/commit/8a690b2), [8706480](https://github.com/zerocluster/postgresql/commit/8706480); 👬 zdm)
+
+Compare with the previous release: [v2.36.2...v2.36.3](https://github.com/zerocluster/postgresql/compare/v2.36.2...v2.36.3)
+
 ### v2.36.2 (2026-12-18)
 
 **Other changes**:
