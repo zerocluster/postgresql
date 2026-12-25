@@ -1,5 +1,13 @@
 # Changelog
 
+### v2.36.6 (2026-12-25)
+
+**Other changes**:
+
+- chore(deps): update locked dependencies (● [ac6419e](https://github.com/zerocluster/postgresql/commit/ac6419e), [c2c5a2c](https://github.com/zerocluster/postgresql/commit/c2c5a2c); 👬 zdm)
+
+Compare with the previous release: [v2.36.5...v2.36.6](https://github.com/zerocluster/postgresql/compare/v2.36.5...v2.36.6)
+
 ### v2.36.5 (2026-12-22)
 
 **Other changes**:
